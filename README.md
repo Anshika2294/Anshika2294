@@ -31,12 +31,11 @@ IT graduate from **UIT Shimla** (B.Tech, CGPI 8.85). I build RAG-based AI applic
 |---|---|---|
 | [SymptoSense](https://github.com/Anshika2294/Symptosense-AI-based-prediction-system) | RAG-based symptom checker chatbot: PDF ingestion, embeddings, Pinecone semantic search, LLM responses, CI/CD | Python, LangChain, Pinecone, Flask, GitHub Actions |
 | [ExamGuard](https://github.com/Anshika2294/Examgaurd_prod) | Secure exam proctoring: candidate app, FastAPI backend, admin dashboard; detects unauthorized AI tools, VPNs, screenshot utilities | Python, Tkinter, FastAPI |
-| [RAG-based AI Tutor](https://github.com/Anshika2294/RAG-based-AI-Tutor) | (1 line likho: ye kya karta hai) | Python |
-| [Rainfall Prediction App](https://github.com/Anshika2294/rainfall-prediction-app) | (1 line likho: kaunsa model, kaunsa dataset) | Python, ML |
+| [RAG-based AI Tutor](https://github.com/Anshika2294/RAG-based-AI-Tutor) |Converts video to audio and text (speech-to-text), then answers questions from that content via a RAG chatbot grounded in the source material, which reduces hallucinations  | Python |
 
 ## 🏆 Beyond code
 Class Representative (4 years) • Student Rep, Placement & Career Cell • 2× Quibble Quiz Winner • 2× Cricket Tournament Runner-up
 
 ## 📫 Let's connect
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:anshika.shukla2294@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/https://www.linkedin.com/in/anshika-shukla-604945253/)
