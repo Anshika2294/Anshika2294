@@ -1,6 +1,6 @@
 # Hi, I'm Anshika Shukla 👋
 
-### AI/ML & GenAI Developer • Software Testing • Python
+### AI/ML Developer • Software Testing • Python
 
 IT graduate from **UIT Shimla** (B.Tech, CGPI 8.85). I build RAG-based AI applications and I care about software quality, so I test what I build: functional testing, API testing and bug reporting.
 
